@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Property X | Homes & land in Sri Lanka</title><link rel="preload" as="font" type="font/otf" href="fonts/Inter-Regular.otf" crossorigin><link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script><link rel="stylesheet" href="glass.css"><script defer src="motion.js"></script><link rel="stylesheet" href="controls.css"><script defer src="showcase.js"></script><script defer src="controls.js"></script><link rel="stylesheet" href="showcase.css"><link rel="preload" href="assets/0.jpg" as="image"></head>
+<body class="entering"><div id="splash" role="status" aria-label="Loading Property X"><svg id="portal" width="100%" height="100%" aria-hidden="true">
+<defs><path id="brandCross" d="M218 29Q226 20 278 44Q316 0 319 1Q324 6 294 54L335 82L328 80L349 97L282 67L231 127L236 119L214 141Q221 122 265 60Z"/>
+<radialGradient id="backdrop"><stop stop-color="#221017"/><stop offset="1" stop-color="#08080b"/></radialGradient>
+<mask id="opening" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%" style="mask-type:luminance"><rect width="100%" height="100%" fill="white"/><use id="cutout" href="#brandCross" fill="black"/></mask></defs>
+<rect width="100%" height="100%" fill="url(#backdrop)" mask="url(#opening)"/>
+<g id="wordMark" opacity="0"><g fill="none" stroke="#fff" stroke-width="4.6"><path id="p" d="M5 96V61h12a11 11 0 010 22H5"/><use href="#p" x="31"/><path d="M47 83l13 13"/><circle cx="81" cy="78" r="18.3"/><use href="#p" x="101"/><path d="M159 62h-22v32h22m-22-16h21"/><use href="#p" x="160"/><path d="M176 83l13 13m1-34h28m-14 0v34m14-36 15 21 15-21m-15 21v15"/></g></g><use id="redMark" href="#brandCross" fill="#eb001c" opacity="0"/>
+</svg></div>
+<header class="lens"><a href="#" aria-label="Property X home" onclick="resetAll()"><img src="assets/light.svg" alt="Property X"></a>
+<nav><button data-type="Land" onclick="browse('Land')">Land</button><button data-type="Apartment" onclick="browse('Apartment')">Apartments</button><button data-type="Commercial" onclick="browse('Commercial')">Commercial</button><button data-type="House" onclick="browse('House')">Houses</button><button onclick="discover(0)">Discover</button></nav>
+<div class="actions"><button id="savedBtn" aria-label="Saved properties" onclick="savedView()"></button><button role="switch" aria-label="Dark mode" aria-checked="false" id="theme"><span></span></button><button id="find" class="red" onclick="filters()">Search</button><button class="mobile" onclick="menu()" aria-label="Menu"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M3 8h18M3 16h18"/></svg></button></div></header>
+<main>
+<section id="hero">
+<div id="scene"></div>
+<div class="intro"><small><i></i> REAL ESTATE IN SRI LANKA</small>
+<h1><span>Find your</span><span>place in the sun.</span></h1>
+<div class="slider"><button onclick="slide(-1)" aria-label="Previous slide">Previous</button><button onclick="slide(1)" aria-label="Next slide">Next</button><b id="number"></b></div></div>
+<button id="spot" class="lens" onclick="details(feature[active])"></button>
+<form id="search" class="lens">
+<div class="modes"><button type="button" onclick="mode('Buy')">Buy</button><button type="button" onclick="mode('Rent')">Rent</button></div>
+<label>Location<input id="town" list="cities" placeholder="City or suburb" autocomplete="off"><datalist id="cities"></datalist></label>
+<label>Property type<select id="kind"><option value="">All types</option><option>House</option><option>Apartment</option><option>Land</option><option>Commercial</option></select></label>
+<label>Budget<select id="budget"></select></label>
+<button class="red" id="submit">Search</button></form>
+</section>
+<section id="collection"><small><i></i> THE PROPERTY X COLLECTION</small>
+<div class="heading"><h2 id="title">Selected properties</h2><div class="actions"><button onclick="filters()" id="filter"></button><select id="sort" aria-label="Sort by"><option>Featured</option><option>Lowest price</option><option>Highest price</option><option>Lowest unit price</option></select></div></div>
+<div id="chips"></div><div id="grid"></div></section>
+<section class="banner"><small>DISCOVER PROPERTY X</small><h2>Take a closer look.</h2><button onclick="discover(0)">Explore the collection</button></section>
+<section class="contact"><div><small>GET IN TOUCH</small><h2>Talk to our team</h2></div><div id="channels"></div><button class="dark" onclick="enquire()">List a property</button></section></main><footer><img src="assets/logo.svg" alt="Property X"><p>© 2027 CODEBREAK Creatives</p><a href="#">Back to top</a></footer>
+<div id="tray" hidden></div><dialog id="modal"></dialog><div id="toast" role="status"></div>
+</body></html>
+
+
